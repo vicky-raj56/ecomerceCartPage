@@ -8,7 +8,7 @@ function Navbar() {
   });
   const itemLength = cartSelector.length ? cartSelector.length : 0;
 
-  console.log("selector", cartSelector);
+  // console.log("selector", cartSelector);
 
   return (
     <div className=" bg-gray-500 shadow-xl text-white sticky top-0 z-100">
