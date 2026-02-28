@@ -22,7 +22,10 @@ function SingleCart({ data }) {
         <div className="cart-info text-lg font-semibold flex flex-col items-end justify-center">
           <h1>{data.title}</h1>
           <h1 className="text-blue-500">
-            ₹ {data.price ? data.price * data.quantity : data.price}
+            ₹{" "}
+            {data.price
+              ? (data.price * data.quantity).toFixed(2)
+              : data.price.toFixed(2)}
           </h1>
           <div className="add-remove  flex items-center justify-center gap-2 bg-gray-200 px-2 rounded font-bold ">
             <span

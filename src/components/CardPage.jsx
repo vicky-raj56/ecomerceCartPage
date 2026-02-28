@@ -1,6 +1,7 @@
 import React from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { addToCart, removeToCart } from "../app/CartSlice/cartSlice";
+import { Link } from "react-router-dom";
 
 function CardPage({ data }) {
   const { id, thumbnail, title, brand, price, rating } = data;
@@ -10,13 +11,15 @@ function CardPage({ data }) {
   return (
     <div>
       <div className="card w-75 rounded-lg border bg-gray-100 text-black hover:scale-101 delay-75 transition-all">
-        <div className="image w-full h-45 overflow-hidden bg-transparent text-transparent p-2 ">
-          <img
-            src={thumbnail}
-            alt="image"
-            className="object-cover w-full h-full hover:scale-105 transition-all "
-          />
-        </div>
+        <Link to={`/product/${id}`}>
+          <div className="image w-full h-45 overflow-hidden bg-transparent text-transparent p-2 ">
+            <img
+              src={thumbnail}
+              alt="image"
+              className="object-cover w-full h-full hover:scale-105 transition-all "
+            />
+          </div>
+        </Link>
         <div className="item-info flex flex-col  p-2 font-semibold overflow-hidden px-3">
           <h1 className="text-nowrap overflow-hidden text-xl">{title}</h1>
           <h1 className="opacity-[0.5]">{brand}</h1>

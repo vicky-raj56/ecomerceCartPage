@@ -13,7 +13,18 @@ function Navbar() {
   return (
     <div className=" bg-gray-500 shadow-xl text-white sticky top-0 z-100">
       <nav className="flex items-center justify-between px-15 py-7  ">
-        <h1 className="text-2xl font-bold ">Logo</h1>
+        <h1 className="text-2xl font-bold ">
+          <Link
+            to={"/"}
+            className="w-12 inline-block h-12 rounded-full overflow-hidden"
+          >
+            <img
+              src="/7941375.jpg"
+              alt=""
+              className="w-full rounded-full h-full"
+            />
+          </Link>
+        </h1>
         <ul className="flex items-center gap-10 text-2xl font-bold cursor-pointer">
           <li>
             {" "}

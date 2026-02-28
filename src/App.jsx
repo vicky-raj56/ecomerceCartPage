@@ -5,6 +5,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import PageNotFound from "./components/PageNotFound";
 import CartPage from "./pages/CartPage";
+import SingleCardpageDetail from "./components/SingleCardpageDetail";
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/cart" element={<CartPage />} />
+        <Route path="/product/:id" element={<SingleCardpageDetail />} />
         <Route path="*" element={<PageNotFound />} />
       </Routes>
     </BrowserRouter>
